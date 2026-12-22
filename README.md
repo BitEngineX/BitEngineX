@@ -1,60 +1,72 @@
-<div align="right">
+<div align="center">
 
-# سلام 👋
+# Hi, I'm BitEngineX 👋
 
-من ابزار می‌سازم — بیشتر برای ترمینال و برای کاربرهای فارسی‌زبان.
-کارم را با این قاعده می‌سنجم: **بفهمش، اجرا کن، ثابت کن.**
+**Build it. Run it. Prove it.**
 
-📧 راه تماس: **[bitengine305@gmail.com](mailto:bitengine305@gmail.com)**
-🐍 پایتون · ⌨️ TUI/CLI · 📚 آموزش یادگیری ماشین
+Python · terminal tooling · Persian-first machine-learning education
+
+**English** · [فارسی](README.fa.md)
+
+[![Email](https://img.shields.io/badge/Email-bitengine305%40gmail.com-EA4335?logo=gmail&logoColor=white)](mailto:bitengine305@gmail.com)
+[![Python](https://img.shields.io/badge/Python-3.9%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![Focus](https://img.shields.io/badge/Focus-ML%20education%20%26%20CLI-7c3aed)](#featured-projects)
+[![Persian](https://img.shields.io/badge/Persian-RTL%20ready-0ea5e9)](#featured-projects)
 
 </div>
 
 ---
 
-## 🚀 پروژه‌ها
+## About
+
+- 🐍 I write **Python** tools that run locally — small surface, real output, no cloud required.
+- ⌨️ I like **terminal-first** interfaces: a TUI when I need to think, a CLI when I need to script.
+- 📚 I work on **machine-learning education in Persian** — not machine-translated text, but properly shaped RTL layouts, Persian numerals, and typeset diagrams.
+- 🤝 When a project builds on someone else's work, I state the source, the license, and the removal policy in plain language.
+
+## Featured projects
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
 ### 🎓 [superlab-persian](https://github.com/BitEngineX/superlab-persian)
 
-ترجمهٔ کامل فارسی و راست‌به‌چپ **آزمایشگاه جامع یادگیری ماشین**:
-۵۹ درس تعاملی، ۱۷ راهنمای مرجع، ۲۸ تصویر آموزشی با متن فارسی و
-آزمایش‌های پایتون قابل اجرا — کاملاً محلی و بدون هیچ درخواست بیرونی.
+A complete **Persian, right-to-left edition** of the *Machine Learning Super Lab* course: 59 interactive lessons, 17 reference chapters, 28 illustrated diagrams and runnable Python labs — fully offline, no CDN calls.
 
-`Python` `RTL` `Vazirmatn` `Machine Learning`
+Every terminal command, lesson ID and reference URL is unchanged from the original course. The translated repository is written entirely in Persian; the upstream English README is preserved inside it for attribution.
+
+`Persian` `RTL` `Vazirmatn` `Machine Learning`
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
 ### ⬛ [pixi](https://github.com/BitEngineX/pixi)
 
-مدیر وظیفهٔ ماتریس آیزنهاور برای ترمینال: TUI سریع، امتیازدهی روزانه و
-مستندات فارسی/انگلیسی. برای کسانی که کارشان را با کیبورد جلو می‌برند.
+A keyboard-driven **Eisenhower Matrix task manager** for the terminal: nested task tree, four-quadrant triage, a gamified daily score, a scriptable CLI and an interactive TUI. Docs in English, with a Persian tutorial included.
 
-`Python` `Textual` `CLI` `GTD`
+`Python` `Textual` `CLI` `GTD` `MIT`
 
 </td>
 </tr>
 </table>
 
-## 🧭 چطور کار می‌کنم
+## How I work
 
-- **قابل اجرا، نه فقط توصیفی** — هر چیزی که می‌سازم دستور اجرا دارد و خروجی واقعی می‌دهد.
-- **فارسی‌محور و راست‌به‌چپ** — نه ترجمهٔ ماشینی؛ رابط، متن، تصویر و رقم‌ها با دقت تنظیم می‌شوند.
-- **شفاف در منبع و مجوز** — هر پروژه‌ای که بر پایهٔ کار دیگران باشد، منبع، مجوز و تعهد حذف را صریح می‌نویسد.
+| | |
+|---|---|
+| **Runnable, not descriptive** | Every project ships the command that produces the result — and the evidence that it did. |
+| **Localisation is engineering** | Persian editions mean bidi-correct math, Persian digits in prose, Latin digits in code, and diagrams re-typeset, not just translated. |
+| **Transparent provenance** | Derivative work states its source, its license scope, and how to request removal. |
 
-## 📫 تماس
+## Contact
 
-- ایمیل: **[bitengine305@gmail.com](mailto:bitengine305@gmail.com)**
-- باگ، پیشنهاد یا درخواست همکاری: در همان مخزن مربوطه Issue باز کنید.
+- 📧 Email: **[bitengine305@gmail.com](mailto:bitengine305@gmail.com)**
+- 🐛 Bugs and feature requests: open an issue in the relevant repository — I read them all.
+- 🌐 Persian version of this page: [README.fa.md](README.fa.md)
 
 <div align="center">
 
----
-
-<sub>ساخته‌شده با احترام به کار دیگران · Built with respect for other people's work</sub>
+<sub>Working in English and Persian · ساخته‌شده با احترام به کار دیگران</sub>
 
 </div>
